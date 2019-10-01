@@ -9,7 +9,7 @@
     * Confirm to finishing GitHub action `Docker Image CI`
         * https://github.com/ryu-sato/vue_practice_app/actions?workflow=Docker+Image+CI
     * Confirm to creating docker container whose tag is same as git hash
-        * https://hub.docker.com/r/ryu310/vue_practice_app/tags
+        * https://cloud.docker.com/repository/docker/ryu310/vue_practice_app/tags
 3. Add new `Release` (and then git tag)
     * Open following URL
         * https://github.com/ryu-sato/vue_practice_app/releases/new
