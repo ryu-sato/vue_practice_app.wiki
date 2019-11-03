@@ -20,7 +20,7 @@
         | Tag version | X.Y.Z (follow [semver](https://semver.org/)) |
         | Target | stable |
         | Release title | X.Y.Z |
-        | Describe this release | <INPUT FEATURES / IMPROVES / FIXES> |
+        | Describe this release | <INPUT FEATURES / IMPROVES / FIXES / SUPPORT> |
 4. Wait to deploying docker container to k8s
     * Confirm to finishing GitHub action `Deploy docker container to kubernetes`
         * https://github.com/ryu-sato/vue_practice_app/actions?workflow=Deploy+docker+container+to+kubernetes
